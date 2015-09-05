@@ -1,4 +1,5 @@
 INTRODUCTION
+
 My History of the World was begun in 2007 as a project to "accentuate" the historical veracity of the Biblical Narrative. My own interests are quite eclectic; and it has always been my intention in this History to touch every country and tribe in as many subjects and issues as possible.
 
 Obviously such an endeavor is far beyond the capabilities of one person; and so everyone can now contribute to my project.
